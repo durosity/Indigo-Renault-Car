@@ -51,6 +51,10 @@ class Plugin(indigo.PluginBase):
     # Plugin Lifecycle
     ########################################
     
+    def getDeviceList(self, filter="", valuesDict=None, typeId="", targetId=0):
+        """Device menu for event dialogs; honours the list's filter (e.g. self.renaultVehicle)."""
+        return [(str(d.id), d.name) for d in indigo.devices.iter(filter or "self")]
+
     def startup(self):
         self.debugLog(u"Startup called")
         

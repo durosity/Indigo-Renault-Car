@@ -2,7 +2,7 @@
 <Events>
     <!-- Charging Status Changed Event -->
     <Event id="chargingStatusChanged">
-        <n>Charging Status Changed</n>
+        <Name>Charging Status Changed</Name>
         <TriggerLabel>Charging Status</TriggerLabel>
         <TriggerLabelPrefix>Status:</TriggerLabelPrefix>
         <ControlPageLabel>Charging Status Changed</ControlPageLabel>
@@ -31,7 +31,7 @@
 
     <!-- Battery Level Changed Event -->
     <Event id="batteryLevelChanged">
-        <n>Battery Level Changed</n>
+        <Name>Battery Level Changed</Name>
         <TriggerLabel>Battery Level</TriggerLabel>
         <TriggerLabelPrefix>Level:</TriggerLabelPrefix>
         <ControlPageLabel>Battery Level Changed</ControlPageLabel>
@@ -58,7 +58,7 @@
 
     <!-- Plug Status Changed Event -->
     <Event id="plugStatusChanged">
-        <n>Plug Status Changed</n>
+        <Name>Plug Status Changed</Name>
         <TriggerLabel>Plug Status</TriggerLabel>
         <TriggerLabelPrefix>Status:</TriggerLabelPrefix>
         <ControlPageLabel>Plug Status Changed</ControlPageLabel>
@@ -81,7 +81,7 @@
 
     <!-- HVAC Status Changed Event -->
     <Event id="hvacStatusChanged">
-        <n>HVAC Status Changed</n>
+        <Name>HVAC Status Changed</Name>
         <TriggerLabel>HVAC Status</TriggerLabel>
         <TriggerLabelPrefix>HVAC:</TriggerLabelPrefix>
         <ControlPageLabel>HVAC Status Changed</ControlPageLabel>
@@ -104,7 +104,7 @@
 
     <!-- Charging Power Changed Event -->
     <Event id="chargingPowerChanged">
-        <n>Charging Power Changed</n>
+        <Name>Charging Power Changed</Name>
         <TriggerLabel>Charging Power</TriggerLabel>
         <TriggerLabelPrefix>Power:</TriggerLabelPrefix>
         <ControlPageLabel>Charging Power Changed</ControlPageLabel>
